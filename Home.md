@@ -1,4 +1,3 @@
-Welcome to the cybersecurity-lab wiki!
 
 # Welcome to My Cybersecurity Labs 🛡️
 
